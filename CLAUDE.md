@@ -97,9 +97,6 @@ def my_transform(image, parameter):
 Register in the transforms dict: `transformations = {'my_trans': {'function': my_transform, 'min': -1.0, 'max': 1.0}}`
 
 
-## coding style
-always wise clear and consise code.
-
 ## documentation
 always document features in the relevant README.md files and in code docstrings. Use type hints for clarity.
 
